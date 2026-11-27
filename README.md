@@ -16,7 +16,7 @@
 
 A project explanation video will be added after the dashboard walkthrough is recorded. It will demonstrate the data preparation process, Power Query transformations, report visuals, filters, and final dashboard.
 
-**Video Link:** To be added after recording.
+**Video Link:** https://drive.google.com/drive/folders/1WcI6g5x-E_fLQ_ZQMBBh0lc9rPE6C530?usp=sharing
 
 ---
 
@@ -309,7 +309,7 @@ It demonstrates how raw sales data can be transformed into an organised and inte
 
 The project is maintained in a separate GitHub repository.
 
-The planned commits document the development of the project:
+The planned commits document the development of the projxect:
 
 1. **Initial Commit** – Add the Power BI project file and original dataset.
 2. **Documentation Commit** – Add README documentation and report screenshots.
